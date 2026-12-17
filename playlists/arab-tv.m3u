@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-16T20:27:33.215Z
+# Generated: 2026-12-17T03:35:38.959Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -258,6 +258,19 @@ https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa" tvg-name="Movies Thriller" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Saudi Arabia | Foreign Movies",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 
+# === Saudi Arabia | Sports ===
+#EXTINF:-1 tvg-id="KSASports1.sa" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Saudi Arabia | Sports",KSA Sports 1
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+
+#EXTINF:-1 tvg-id="KSASports2.sa" tvg-name="KSA Sports 2" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Saudi Arabia | Sports",KSA Sports 2
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+
+#EXTINF:-1 tvg-id="KSASports3.sa" tvg-name="KSA Sports 3" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Saudi Arabia | Sports",KSA Sports 3
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+
+#EXTINF:-1 tvg-id="KSASports4.sa" tvg-name="KSA Sports 4" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Saudi Arabia | Sports",KSA Sports 4
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
+
 # === Syria | Family ===
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" tvg-logo="https://i.imgur.com/8FILgXT.jpeg" group-title="Syria | Family",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
@@ -314,7 +327,7 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNMoviesAction.ae" tvg-name="OSN Movies Action" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="United Arab Emirates | Foreign Movies",OSN Movies Action
-http://116.90.120.151:8000/play/a0ax/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNMoviesHollywood.ae" tvg-name="OSN Movies Hollywood" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="United Arab Emirates | Foreign Movies",OSN Movies Hollywood
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8

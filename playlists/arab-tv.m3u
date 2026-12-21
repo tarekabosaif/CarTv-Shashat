@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-20T20:48:58.895Z
+# Generated: 2026-12-21T02:45:48.820Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -364,10 +364,16 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates | Arabic Movies",Cinema 2
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="United Arab Emirates | Arabic Movies",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-name="Star Movies Middle East" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="United Arab Emirates | Arabic Movies",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 
 # === United Arab Emirates | Foreign Movies ===
+#EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="United Arab Emirates | Foreign Movies",MBC Action
+http://185.9.2.18/chid_378/index.m3u8
+
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC Bollywood" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="United Arab Emirates | Foreign Movies",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 

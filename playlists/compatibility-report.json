@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:39:07.185Z",
+  "generatedAt": "2026-12-21T23:53:48.936Z",
   "totalChannels": 118,
   "online": 46,
   "offline": 72,
@@ -37,7 +37,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:36:50.018Z"
+      "checkedAt": "2026-12-21T23:51:13.857Z"
     },
     {
       "id": "BahrainSports2.bh",
@@ -70,7 +70,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:36:49.862Z"
+      "checkedAt": "2026-12-21T23:51:14.169Z"
     },
     {
       "id": "CBCDrama.eg",
@@ -83,7 +83,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:44.147Z"
+      "checkedAt": "2026-12-21T23:51:09.028Z"
     },
     {
       "id": "DMCDrama.eg",
@@ -96,7 +96,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:44.159Z"
+      "checkedAt": "2026-12-21T23:51:09.029Z"
     },
     {
       "id": "NileDrama.eg",
@@ -122,7 +122,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:36:45.369Z"
+      "checkedAt": "2026-12-21T23:51:10.632Z"
     },
     {
       "id": "RotanaCinemaEgypt.eg",
@@ -135,7 +135,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:50.446Z"
+      "checkedAt": "2026-12-21T23:51:14.597Z"
     },
     {
       "id": "MixHollywood.eg",
@@ -148,7 +148,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:51.975Z"
+      "checkedAt": "2026-12-21T23:51:16.395Z"
     },
     {
       "id": "AlGhadTV.eg",
@@ -195,7 +195,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:00.116Z"
+      "checkedAt": "2026-12-21T23:51:25.926Z"
     },
     {
       "id": "AlMasriyah.eg",
@@ -208,7 +208,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://185.9.2.18/chid_247/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:50.345Z"
+      "checkedAt": "2026-12-21T23:51:14.541Z"
     },
     {
       "id": "AlQaheraNews.eg",
@@ -221,7 +221,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:36:50.326Z"
+      "checkedAt": "2026-12-21T23:51:14.597Z"
     },
     {
       "id": "AlfathSonnahTV.eg",
@@ -247,7 +247,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:02.729Z"
+      "checkedAt": "2026-12-21T23:51:28.826Z"
     },
     {
       "id": "AlhayatTV.eg",
@@ -301,7 +301,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:04.745Z"
+      "checkedAt": "2026-12-21T23:51:31.869Z"
     },
     {
       "id": "CBC.eg",
@@ -314,7 +314,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:00.405Z"
+      "checkedAt": "2026-12-21T23:51:26.325Z"
     },
     {
       "id": "CBCSofra.eg",
@@ -327,7 +327,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:00.406Z"
+      "checkedAt": "2026-12-21T23:51:26.333Z"
     },
     {
       "id": "DMC.eg",
@@ -340,7 +340,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:00.403Z"
+      "checkedAt": "2026-12-21T23:51:26.327Z"
     },
     {
       "id": "ElRadio9090FM.eg",
@@ -366,7 +366,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:07.440Z"
+      "checkedAt": "2026-12-21T23:51:34.849Z"
     },
     {
       "id": "ExtraLive.eg",
@@ -379,7 +379,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:05.075Z"
+      "checkedAt": "2026-12-21T23:51:32.218Z"
     },
     {
       "id": "ExtraNews.eg",
@@ -392,7 +392,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:05.057Z"
+      "checkedAt": "2026-12-21T23:51:32.220Z"
     },
     {
       "id": "HudaTV.eg",
@@ -418,7 +418,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:07.327Z"
+      "checkedAt": "2026-12-21T23:51:35.053Z"
     },
     {
       "id": "HyaTV.eg",
@@ -431,7 +431,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:05.068Z"
+      "checkedAt": "2026-12-21T23:51:32.240Z"
     },
     {
       "id": "Mazzika.eg",
@@ -457,7 +457,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:08.902Z"
+      "checkedAt": "2026-12-21T23:51:36.670Z"
     },
     {
       "id": "MBC1Egypt.eg",
@@ -483,7 +483,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:15.122Z"
+      "checkedAt": "2026-12-21T23:51:41.614Z"
     },
     {
       "id": "MBCMasr.eg",
@@ -509,7 +509,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:12.495Z"
+      "checkedAt": "2026-12-21T23:51:42.178Z"
     },
     {
       "id": "MBCMasr2.eg",
@@ -535,7 +535,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:12.878Z"
+      "checkedAt": "2026-12-21T23:51:42.282Z"
     },
     {
       "id": "MixBelAraby.eg",
@@ -548,7 +548,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:07.744Z"
+      "checkedAt": "2026-12-21T23:51:35.407Z"
     },
     {
       "id": "MixOne.eg",
@@ -561,7 +561,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:15.418Z"
+      "checkedAt": "2026-12-21T23:51:42.625Z"
     },
     {
       "id": "NogoumFMTV.eg",
@@ -574,7 +574,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://nogoumtv.nrpstream.com/hls/stream.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:15.283Z"
+      "checkedAt": "2026-12-21T23:51:42.401Z"
     },
     {
       "id": "WatanTV.eg",
@@ -600,7 +600,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:19.844Z"
+      "checkedAt": "2026-12-21T23:51:45.401Z"
     },
     {
       "id": "beINSportsXTRA.int",
@@ -661,7 +661,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:16.870Z"
+      "checkedAt": "2026-12-21T23:51:44.058Z"
     },
     {
       "id": "JordanComedy.jo",
@@ -681,34 +681,34 @@
           "codec": "aac",
           "profile": "LC",
           "channels": 2,
-          "sampleRate": "48000",
+          "sampleRate": "44100",
           "language": null
         },
         {
           "codec": "aac",
           "profile": "LC",
           "channels": 2,
-          "sampleRate": "48000",
+          "sampleRate": "44100",
           "language": null
         },
         {
           "codec": "aac",
           "profile": "LC",
           "channels": 2,
-          "sampleRate": "48000",
+          "sampleRate": "44100",
           "language": null
         },
         {
           "codec": "aac",
           "profile": "LC",
           "channels": 2,
-          "sampleRate": "48000",
+          "sampleRate": "44100",
           "language": null
         }
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:24.444Z"
+      "checkedAt": "2026-12-21T23:51:52.964Z"
     },
     {
       "id": "JordanSport.jo",
@@ -755,7 +755,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:34.524Z"
+      "checkedAt": "2026-12-21T23:52:04.191Z"
     },
     {
       "id": "KTVSport.kw",
@@ -768,7 +768,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:24.720Z"
+      "checkedAt": "2026-12-21T23:51:53.497Z"
     },
     {
       "id": "KTVSportPlus.kw",
@@ -815,7 +815,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:33.023Z"
+      "checkedAt": "2026-12-21T23:52:02.200Z"
     },
     {
       "id": "Baraem.qa",
@@ -828,7 +828,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:24.778Z"
+      "checkedAt": "2026-12-21T23:51:53.310Z"
     },
     {
       "id": "JeemTV.qa",
@@ -841,7 +841,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:24.797Z"
+      "checkedAt": "2026-12-21T23:51:53.354Z"
     },
     {
       "id": "beINMovies4Family.qa",
@@ -854,7 +854,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:34.812Z"
+      "checkedAt": "2026-12-21T23:52:04.522Z"
     },
     {
       "id": "beINDrama1.qa",
@@ -867,7 +867,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:34.825Z"
+      "checkedAt": "2026-12-21T23:52:04.517Z"
     },
     {
       "id": "beINMovies3Drama.qa",
@@ -880,7 +880,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:34.824Z"
+      "checkedAt": "2026-12-21T23:52:04.521Z"
     },
     {
       "id": "beINSeries1.qa",
@@ -893,7 +893,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:34.830Z"
+      "checkedAt": "2026-12-21T23:52:04.542Z"
     },
     {
       "id": "beINSeries2.qa",
@@ -906,7 +906,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:34.824Z"
+      "checkedAt": "2026-12-21T23:52:04.536Z"
     },
     {
       "id": "beINMovies1Premiere.qa",
@@ -919,7 +919,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.147Z"
+      "checkedAt": "2026-12-21T23:52:04.876Z"
     },
     {
       "id": "beINMovies2Action.qa",
@@ -932,7 +932,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.154Z"
+      "checkedAt": "2026-12-21T23:52:04.879Z"
     },
     {
       "id": "AlkassEight.qa",
@@ -945,7 +945,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.134Z"
+      "checkedAt": "2026-12-21T23:52:04.875Z"
     },
     {
       "id": "AlkassFive.qa",
@@ -958,7 +958,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.153Z"
+      "checkedAt": "2026-12-21T23:52:04.900Z"
     },
     {
       "id": "AlkassFour.qa",
@@ -971,7 +971,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.135Z"
+      "checkedAt": "2026-12-21T23:52:04.892Z"
     },
     {
       "id": "AlkassNine.qa",
@@ -984,7 +984,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.426Z"
+      "checkedAt": "2026-12-21T23:52:05.237Z"
     },
     {
       "id": "AlkassOne.qa",
@@ -997,7 +997,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.436Z"
+      "checkedAt": "2026-12-21T23:52:05.223Z"
     },
     {
       "id": "AlkassSeven.qa",
@@ -1010,7 +1010,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.426Z"
+      "checkedAt": "2026-12-21T23:52:05.257Z"
     },
     {
       "id": "AlkassSHOOF.qa",
@@ -1023,7 +1023,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.446Z"
+      "checkedAt": "2026-12-21T23:52:05.250Z"
     },
     {
       "id": "AlkassSHOOF2.qa",
@@ -1036,7 +1036,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.430Z"
+      "checkedAt": "2026-12-21T23:52:05.255Z"
     },
     {
       "id": "AlkassSHOOF3.qa",
@@ -1049,7 +1049,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.731Z"
+      "checkedAt": "2026-12-21T23:52:05.579Z"
     },
     {
       "id": "AlkassSix.qa",
@@ -1062,7 +1062,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.718Z"
+      "checkedAt": "2026-12-21T23:52:05.584Z"
     },
     {
       "id": "AlkassTen.qa",
@@ -1075,7 +1075,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.737Z"
+      "checkedAt": "2026-12-21T23:52:05.581Z"
     },
     {
       "id": "AlkassThree.qa",
@@ -1088,7 +1088,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.717Z"
+      "checkedAt": "2026-12-21T23:52:05.663Z"
     },
     {
       "id": "AlkassTwo.qa",
@@ -1101,7 +1101,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.709Z"
+      "checkedAt": "2026-12-21T23:52:05.645Z"
     },
     {
       "id": "beINSports.qa",
@@ -1114,7 +1114,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.010Z"
+      "checkedAt": "2026-12-21T23:52:06.004Z"
     },
     {
       "id": "beINSports1.qa",
@@ -1127,7 +1127,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.990Z"
+      "checkedAt": "2026-12-21T23:52:06.010Z"
     },
     {
       "id": "beINSports2.qa",
@@ -1140,7 +1140,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:35.997Z"
+      "checkedAt": "2026-12-21T23:52:06.014Z"
     },
     {
       "id": "beINSports3.qa",
@@ -1153,7 +1153,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.041Z"
+      "checkedAt": "2026-12-21T23:52:06.016Z"
     },
     {
       "id": "beINSports4.qa",
@@ -1166,7 +1166,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.037Z"
+      "checkedAt": "2026-12-21T23:52:06.027Z"
     },
     {
       "id": "beINSports5.qa",
@@ -1179,7 +1179,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.306Z"
+      "checkedAt": "2026-12-21T23:52:06.379Z"
     },
     {
       "id": "beINSports6.qa",
@@ -1192,7 +1192,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.306Z"
+      "checkedAt": "2026-12-21T23:52:06.367Z"
     },
     {
       "id": "beINSports7.qa",
@@ -1205,7 +1205,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.306Z"
+      "checkedAt": "2026-12-21T23:52:06.373Z"
     },
     {
       "id": "beINSports8.qa",
@@ -1218,7 +1218,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.311Z"
+      "checkedAt": "2026-12-21T23:52:06.383Z"
     },
     {
       "id": "beINSportsEnglish1.qa",
@@ -1231,7 +1231,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.309Z"
+      "checkedAt": "2026-12-21T23:52:06.378Z"
     },
     {
       "id": "beINSportsEnglish2.qa",
@@ -1244,7 +1244,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540\n",
-      "checkedAt": "2026-12-21T13:37:51.530Z"
+      "checkedAt": "2026-12-21T23:52:21.585Z"
     },
     {
       "id": "beINSportsNews.qa",
@@ -1257,7 +1257,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.660Z"
+      "checkedAt": "2026-12-21T23:52:06.717Z"
     },
     {
       "id": "beINSportsXtra1.qa",
@@ -1270,7 +1270,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.581Z"
+      "checkedAt": "2026-12-21T23:52:06.705Z"
     },
     {
       "id": "beINSportsXtra2.qa",
@@ -1283,7 +1283,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.644Z"
+      "checkedAt": "2026-12-21T23:52:06.721Z"
     },
     {
       "id": "beINSportsXtra3.qa",
@@ -1296,7 +1296,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:36.644Z"
+      "checkedAt": "2026-12-21T23:52:06.759Z"
     },
     {
       "id": "beINSportsXtra4.qa",
@@ -1309,7 +1309,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:51.866Z"
+      "checkedAt": "2026-12-21T23:52:21.915Z"
     },
     {
       "id": "beINSportsXtra5.qa",
@@ -1322,7 +1322,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:51.848Z"
+      "checkedAt": "2026-12-21T23:52:21.927Z"
     },
     {
       "id": "beINSportsXtra6.qa",
@@ -1335,7 +1335,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:51.797Z"
+      "checkedAt": "2026-12-21T23:52:21.907Z"
     },
     {
       "id": "beINSportsXtra7.qa",
@@ -1348,7 +1348,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:51.857Z"
+      "checkedAt": "2026-12-21T23:52:21.930Z"
     },
     {
       "id": "beINSportsXtra8.qa",
@@ -1361,7 +1361,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:51.860Z"
+      "checkedAt": "2026-12-21T23:52:21.937Z"
     },
     {
       "id": "beINSportsXtra9.qa",
@@ -1374,7 +1374,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:37:52.129Z"
+      "checkedAt": "2026-12-21T23:52:22.289Z"
     },
     {
       "id": "AlQuranAlKareemTV.sa",
@@ -1400,7 +1400,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:52.554Z"
+      "checkedAt": "2026-12-21T23:52:23.285Z"
     },
     {
       "id": "HolyQuranRadio.sa",
@@ -1426,7 +1426,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:53.757Z"
+      "checkedAt": "2026-12-21T23:52:22.696Z"
     },
     {
       "id": "IqraaQuran.sa",
@@ -1480,7 +1480,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:04.432Z"
+      "checkedAt": "2026-12-21T23:52:35.401Z"
     },
     {
       "id": "AtfalMawahebTV.sa",
@@ -1506,7 +1506,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:37:54.829Z"
+      "checkedAt": "2026-12-21T23:52:25.414Z"
     },
     {
       "id": "RotanaComedy.sa",
@@ -1519,7 +1519,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:04.758Z"
+      "checkedAt": "2026-12-21T23:52:35.769Z"
     },
     {
       "id": "BabAlHara.sa",
@@ -1594,7 +1594,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:10.699Z"
+      "checkedAt": "2026-12-21T23:52:43.039Z"
     },
     {
       "id": "Maraya.sa",
@@ -1669,7 +1669,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:12.133Z"
+      "checkedAt": "2026-12-21T23:52:44.403Z"
     },
     {
       "id": "MBCMasrDrama.sa",
@@ -1695,7 +1695,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:11.041Z"
+      "checkedAt": "2026-12-21T23:52:43.501Z"
     },
     {
       "id": "MBCPlusDrama.sa",
@@ -1721,7 +1721,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:10.242Z"
+      "checkedAt": "2026-12-21T23:52:42.699Z"
     },
     {
       "id": "RotanaDrama.sa",
@@ -1734,7 +1734,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:12.373Z"
+      "checkedAt": "2026-12-21T23:52:44.764Z"
     },
     {
       "id": "Aflam.sa",
@@ -1809,7 +1809,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:18.300Z"
+      "checkedAt": "2026-12-21T23:52:52.057Z"
     },
     {
       "id": "IqraaArabic.sa",
@@ -1856,7 +1856,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:20.701Z"
+      "checkedAt": "2026-12-21T23:52:53.534Z"
     },
     {
       "id": "MBCMax.sa",
@@ -1869,7 +1869,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:12.435Z"
+      "checkedAt": "2026-12-21T23:52:44.746Z"
     },
     {
       "id": "RotanaCinemaKSA.sa",
@@ -1882,7 +1882,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:12.385Z"
+      "checkedAt": "2026-12-21T23:52:44.778Z"
     },
     {
       "id": "MoviesAction.sa",
@@ -1907,57 +1907,57 @@
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         },
         {
           "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
           "language": null
         }
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:26.564Z"
+      "checkedAt": "2026-12-21T23:53:03.906Z"
     },
     {
       "id": "MoviesThriller.sa",
@@ -2032,7 +2032,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:26.164Z"
+      "checkedAt": "2026-12-21T23:53:03.168Z"
     },
     {
       "id": "KSASports1.sa",
@@ -2042,19 +2042,12 @@
       "online": true,
       "video": {
         "codec": "h264",
-        "profile": "High",
-        "width": 1920,
-        "height": 1080,
-        "fps": "25/1"
+        "profile": null,
+        "width": null,
+        "height": null,
+        "fps": "0/0"
       },
       "audio": [
-        {
-          "codec": "aac",
-          "profile": "LC",
-          "channels": 2,
-          "sampleRate": "48000",
-          "language": null
-        },
         {
           "codec": "aac",
           "profile": null,
@@ -2068,11 +2061,18 @@
           "channels": 2,
           "sampleRate": "48000",
           "language": null
+        },
+        {
+          "codec": "aac",
+          "profile": null,
+          "channels": null,
+          "sampleRate": "0",
+          "language": null
         }
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:27.912Z"
+      "checkedAt": "2026-12-21T23:53:02.266Z"
     },
     {
       "id": "KSASports2.sa",
@@ -2112,7 +2112,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:26.654Z"
+      "checkedAt": "2026-12-21T23:53:01.961Z"
     },
     {
       "id": "KSASports3.sa",
@@ -2152,7 +2152,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:27.384Z"
+      "checkedAt": "2026-12-21T23:53:02.134Z"
     },
     {
       "id": "KSASports4.sa",
@@ -2192,7 +2192,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:33.684Z"
+      "checkedAt": "2026-12-21T23:53:11.996Z"
     },
     {
       "id": "AlSouriyaTV.sy",
@@ -2218,7 +2218,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:35.745Z"
+      "checkedAt": "2026-12-21T23:53:12.616Z"
     },
     {
       "id": "Prime.sy",
@@ -2244,7 +2244,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:30.696Z"
+      "checkedAt": "2026-12-21T23:53:06.999Z"
     },
     {
       "id": "CartoonNetworkArabic.ae",
@@ -2270,7 +2270,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:29.662Z"
+      "checkedAt": "2026-12-21T23:53:05.902Z"
     },
     {
       "id": "MBC3.ae",
@@ -2283,7 +2283,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:28.200Z"
+      "checkedAt": "2026-12-21T23:53:04.253Z"
     },
     {
       "id": "NickJrArabia.ae",
@@ -2309,7 +2309,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:37.232Z"
+      "checkedAt": "2026-12-21T23:53:14.364Z"
     },
     {
       "id": "NickelodeonArabia.ae",
@@ -2335,7 +2335,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:37.225Z"
+      "checkedAt": "2026-12-21T23:53:14.346Z"
     },
     {
       "id": "NicktoonsArabia.ae",
@@ -2361,7 +2361,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:37.097Z"
+      "checkedAt": "2026-12-21T23:53:14.223Z"
     },
     {
       "id": "SpacetoonArabic.ae",
@@ -2387,7 +2387,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:48.072Z"
+      "checkedAt": "2026-12-21T23:53:25.020Z"
     },
     {
       "id": "MBC5.ae",
@@ -2413,7 +2413,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:41.067Z"
+      "checkedAt": "2026-12-21T23:53:20.295Z"
     },
     {
       "id": "OSNFamily.ae",
@@ -2426,7 +2426,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:48.320Z"
+      "checkedAt": "2026-12-21T23:53:25.359Z"
     },
     {
       "id": "MBCDrama.ae",
@@ -2436,10 +2436,10 @@
       "online": true,
       "video": {
         "codec": "h264",
-        "profile": "High",
-        "width": 1920,
-        "height": 1080,
-        "fps": "25/1"
+        "profile": null,
+        "width": null,
+        "height": null,
+        "fps": "0/0"
       },
       "audio": [
         {
@@ -2452,7 +2452,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:52.889Z"
+      "checkedAt": "2026-12-21T23:53:31.784Z"
     },
     {
       "id": "OSNSeriesPrime.ae",
@@ -2465,7 +2465,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:48.325Z"
+      "checkedAt": "2026-12-21T23:53:25.350Z"
     },
     {
       "id": "Cinema1.ae",
@@ -2478,7 +2478,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:48.369Z"
+      "checkedAt": "2026-12-21T23:53:25.442Z"
     },
     {
       "id": "Cinema2.ae",
@@ -2491,7 +2491,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:48.385Z"
+      "checkedAt": "2026-12-21T23:53:25.442Z"
     },
     {
       "id": "MBC2.ae",
@@ -2517,7 +2517,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:54.442Z"
+      "checkedAt": "2026-12-21T23:53:33.666Z"
     },
     {
       "id": "StarMoviesMiddleEast.ae",
@@ -2530,7 +2530,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:53.160Z"
+      "checkedAt": "2026-12-21T23:53:32.118Z"
     },
     {
       "id": "MBCAction.ae",
@@ -2556,7 +2556,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:54.415Z"
+      "checkedAt": "2026-12-21T23:53:33.632Z"
     },
     {
       "id": "MBCBollywood.ae",
@@ -2582,7 +2582,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:38:57.057Z"
+      "checkedAt": "2026-12-21T23:53:37.940Z"
     },
     {
       "id": "OSNMoviesAction.ae",
@@ -2595,7 +2595,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:53.177Z"
+      "checkedAt": "2026-12-21T23:53:32.146Z"
     },
     {
       "id": "OSNMoviesHollywood.ae",
@@ -2608,7 +2608,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:57.331Z"
+      "checkedAt": "2026-12-21T23:53:38.273Z"
     },
     {
       "id": "PeaceTVEnglish.ae",
@@ -2655,7 +2655,7 @@
       ],
       "hasVideo": true,
       "hasAudio": true,
-      "checkedAt": "2026-12-21T13:39:07.185Z"
+      "checkedAt": "2026-12-21T23:53:48.936Z"
     },
     {
       "id": "SharjahSports.ae",
@@ -2668,7 +2668,7 @@
       "hasVideo": false,
       "hasAudio": false,
       "error": "Command failed: ffprobe -v quiet -print_format json -show_streams -show_format -rw_timeout 15000000 https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8\n",
-      "checkedAt": "2026-12-21T13:38:57.286Z"
+      "checkedAt": "2026-12-21T23:53:38.094Z"
     }
   ]
 }

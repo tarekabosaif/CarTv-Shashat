@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-22T04:26:59.409Z
+# Generated: 2026-12-22T13:00:21.638Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -357,6 +357,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-name="OSN Series Prime" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="United Arab Emirates | Series",OSN Series Prime
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="United Arab Emirates | Series",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
+
 # === United Arab Emirates | Arabic Movies ===
 #EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates | Arabic Movies",Cinema 1
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
@@ -369,6 +372,9 @@ http://185.9.2.18/chid_375/index.m3u8
 
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-name="Star Movies Middle East" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="United Arab Emirates | Arabic Movies",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="United Arab Emirates | Arabic Movies",Zee Aflam
+https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
 
 # === United Arab Emirates | Foreign Movies ===
 #EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="United Arab Emirates | Foreign Movies",MBC Action

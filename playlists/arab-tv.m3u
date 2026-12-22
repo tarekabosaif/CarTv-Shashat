@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-21T23:51:08.518Z
+# Generated: 2026-12-22T04:26:59.409Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -15,10 +15,10 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u
 
 # === Egypt | Series ===
 #EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Egypt | Series",CBC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="Egypt | Series",DMC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="NileDrama.eg" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" group-title="Egypt | Series",Nile Drama
 http://185.9.2.18/chid_352/index.m3u8
@@ -39,7 +39,7 @@ https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 http://185.9.2.18/chid_247/index.m3u8
 
 #EXTINF:-1 tvg-id="AlQaheraNews.eg" tvg-name="Al Qahera News" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egypt | Egypt TV",Al Qahera News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg" tvg-name="Alfath Sonnah TV" tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Egypt | Egypt TV",Alfath Sonnah TV
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
@@ -48,28 +48,28 @@ https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="Egypt | Egypt TV",CBC
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 
 #EXTINF:-1 tvg-id="CBCSofra.eg" tvg-name="CBC Sofra" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="Egypt | Egypt TV",CBC Sofra
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 
 #EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="Egypt | Egypt TV",DMC
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
 
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-name="El Radio 9090 FM" tvg-logo="https://www.9090.fm/images/logo.png" group-title="Egypt | Egypt TV",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="ExtraLive.eg" tvg-name="Extra Live" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="Egypt | Egypt TV",Extra Live
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 
 #EXTINF:-1 tvg-id="ExtraNews.eg" tvg-name="Extra News" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="Egypt | Egypt TV",Extra News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-name="Huda TV" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="Egypt | Egypt TV",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 
 #EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="Egypt | Egypt TV",Hya TV
-http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 
 #EXTINF:-1 tvg-id="Mazzika.eg" tvg-name="Mazzika" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="Egypt | Egypt TV",Mazzika
 http://149.100.11.235:8080/Mazzika/index.m3u8
@@ -84,10 +84,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 
 #EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" tvg-logo="https://i.imgur.com/KucgM9c.png" group-title="Egypt | Egypt TV",Mix Bel Araby
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 
 #EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" tvg-logo="https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875" group-title="Egypt | Egypt TV",Mix One
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Egypt | Egypt TV",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8

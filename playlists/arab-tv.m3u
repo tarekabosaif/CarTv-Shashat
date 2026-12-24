@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-24T12:50:42.526Z
+# Generated: 2026-12-24T22:14:37.217Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -34,6 +34,12 @@ https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 # === Egypt | Egypt TV ===
 #EXTINF:-1 tvg-id="AlGhadTV.eg" tvg-name="Al Ghad TV" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="Egypt | Egypt TV",Al Ghad TV
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-name="Al Kahera Wal Nas" tvg-logo="https://i.imgur.com/xa7RK5p.png" group-title="Egypt | Egypt TV",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg" tvg-name="Al Kahera Wal Nas 2" tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="Egypt | Egypt TV",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 
 #EXTINF:-1 tvg-id="AlMasriyah.eg" tvg-name="Al Masriyah" tvg-logo="https://i.imgur.com/wTeOM2J.png" group-title="Egypt | Egypt TV",Al Masriyah
 http://185.9.2.18/chid_247/index.m3u8
@@ -91,6 +97,9 @@ http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Egypt | Egypt TV",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="TeN.eg" tvg-name="TeN" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="Egypt | Egypt TV",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 
 #EXTINF:-1 tvg-id="WatanTV.eg" tvg-name="Watan TV" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Egypt | Egypt TV",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

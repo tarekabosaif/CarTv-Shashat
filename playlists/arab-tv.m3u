@@ -4,7 +4,7 @@
 # Categories: Quran, Kids, Family, Comedy, Theater, Series, Arabic Movies, Foreign Movies, Sports, Egypt TV
 # beIN SPORTS XTRA: validated candidate only
 # No codec-based filtering
-# Generated: 2026-12-31T22:52:51.868Z
+# Generated: 2027-01-01T04:09:05.239Z
 
 # === Bahrain | Sports ===
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain | Sports",Bahrain Sports 1
@@ -93,7 +93,7 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="Saudi Arabia | Quran",Holy Quran Radio
-https://m3u8-byte.alwaysdata.net/live/13.m3u8
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-name="Iqraa Quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Saudi Arabia | Quran",Iqraa Quran
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
@@ -138,19 +138,6 @@ https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MoviesThriller.sa" tvg-name="Movies Thriller" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Saudi Arabia | Foreign Movies",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-
-# === Saudi Arabia | Sports ===
-#EXTINF:-1 tvg-id="KSASports1.sa" tvg-name="KSA Sports 1" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Saudi Arabia | Sports",KSA Sports 1
-https://m3u8-byte.alwaysdata.net/live/9.m3u8
-
-#EXTINF:-1 tvg-id="KSASports2.sa" tvg-name="KSA Sports 2" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Saudi Arabia | Sports",KSA Sports 2
-https://m3u8-byte.alwaysdata.net/live/10.m3u8
-
-#EXTINF:-1 tvg-id="KSASports3.sa" tvg-name="KSA Sports 3" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Saudi Arabia | Sports",KSA Sports 3
-https://m3u8-byte.alwaysdata.net/live/16.m3u8
-
-#EXTINF:-1 tvg-id="KSASports4.sa" tvg-name="KSA Sports 4" tvg-logo="https://i.imgur.com/TNZEKP6.png" group-title="Saudi Arabia | Sports",KSA Sports 4
-https://m3u8-byte.alwaysdata.net/live/17.m3u8
 
 # === Syria | Family ===
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" tvg-logo="https://i.imgur.com/8FILgXT.jpeg" group-title="Syria | Family",Al-Souriya TV
